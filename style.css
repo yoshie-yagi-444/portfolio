@@ -1,0 +1,168 @@
+@charset "UTF-8";
+
+html {
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    vertical-align: bottom;
+}
+
+/* ヘッダー */
+header {
+    height: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    background-color: #fff;
+}
+
+h1 {
+    font-family: "Griffy", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 4rem;
+    color: blueviolet;
+}
+
+
+/* メイン（マップ） */
+main {
+    padding-top: 170px;
+    margin-bottom: 500px;
+}
+.map {
+    max-width: 1000px;
+    aspect-ratio: 3/2;
+    border: 1px solid #000;
+    margin: 0 auto;
+    background: url(../images/map.gif) no-repeat center/cover;
+    position: relative;
+}
+
+.map-item {
+    position: absolute;
+}
+
+.city-hall {
+    width: 10%;
+    top: 16%;
+    left: 18%;
+}
+
+.wood01 {
+    width: 5%;
+    top: 15%;
+    left: 12%;
+    z-index: 10;
+}
+
+.wood02 {
+    width: 7%;
+    top: 15%;
+    left: 13%;
+}
+
+.wood03 {
+    width: 6%;
+    top: 17%;
+    left: 27%;
+}
+
+.zoo {
+    width: 20%;
+    top: -5%;
+    left: 39%;
+}
+
+.peoples01 {
+    width: 5%;
+    top: 10%;
+    left: 45%;
+}
+
+.convini {
+    width: 8%;
+    top: 4.5%;
+    right: 20%;
+}
+
+.hamberger {
+    width: 8%;
+    top: 54%;
+    left: 34%;
+}
+
+.peoples02 {
+    width: 3%;
+    top: 62%;
+    left: 42%;
+}
+
+.ryohonten {
+    width: 8%;
+    top: 40%;
+    right: 8%;
+}
+
+.super_market {
+    width: 13%;
+    top: 47%;
+    left: 52%;
+}
+
+.shrine {
+    width: 8%;
+    top: 45%;
+    left: 8%;
+}
+
+.ramen_shop {
+    width: 8%;
+    bottom: 20%;
+    left:55%;
+}
+
+.koban01 {
+    width: 6%;
+    top: 20%;
+    left: 62%;
+}
+
+.peoples04 {
+    width: 6%;
+    top: 20%;
+    left: 67%;
+}
+
+.cake_shop {
+    width: 7%;
+    bottom: 11%;
+    left: 18%;
+}
+
+.peoples03{
+    width: 4%;
+    bottom: 22%;
+    left: 22%;
+}
+
+.college {
+    width: 12%;
+    bottom: 20%;
+    right: 4%;
+}
+
+/* フッター */
+footer {
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
